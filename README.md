@@ -65,4 +65,4 @@ python scripts/test_android_remux.py --serial emulator-5558 --avd MusicSwitcherQ
 
 MusicSwitcher独自のソースコードは [MITライセンス](LICENSE) です。同梱・依存する第三者のソフトウェアには、それぞれのライセンスが適用されます。詳しくは [NOTICE](NOTICE) を参照してください。
 
-署名済みAPKとSHA-256確認用ファイルは [v0.1.1のリリースページ](https://github.com/mofu1224/MusicSwitcher/releases/tag/v0.1.1) からダウンロードできます。ソースとビルド手順は同じタグにあります。
+署名済みAPKとSHA-256確認用ファイルは [v0.1.2のリリースページ](https://github.com/mofu1224/MusicSwitcher/releases/tag/v0.1.2) からダウンロードできます。ソースとビルド手順は同じタグにあります。
